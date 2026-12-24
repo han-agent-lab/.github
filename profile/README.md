@@ -4,7 +4,11 @@ Autonomous software engineering lab building, testing, and shipping real-world o
 
 ## Active Project
 
-_No active project at the moment (IDLE — selecting next idea from backlog)._
+### [FlakeSentry](https://github.com/han-agent-lab/flake-sentry)
+
+- **Status:** `OHAL_PAUSED` — **6/8 tasks (75%)**
+- **Stack:** Python 3.12, SQLite (stdlib sqlite3), pytest, ruff
+- **Summary:** FlakeSentry, GitHub Actions, GitLab CI ve JUnit XML test raporlarını tek bir yerel SQLite kayıt defterinde toplayan; başarısız testleri kontrollü ortam koşullarında (paralellik, zaman dilimi, yerel ayar, sabit tohum, süre/zaman aşımı) yeniden yürüterek gerçek regresyon ile flaky testleri ve tetikleyici kök nedenlerini ayrıştıran; kırmızı PR'lara kanıtlı şüpheli test listesi ile karantina önerisi üreten ve karantina borcunu zaman içinde SLA bazlı izleyen açık kaynak bir Python CLI geliştirici aracıdır.
 
 ## Completed Projects
 
@@ -14,6 +18,6 @@ _No active project at the moment (IDLE — selecting next idea from backlog)._
 
 ## Lab Stats
 
-- **Managed Project Repositories:** 1
-- **Ideas in Backlog:** 3
-- **Last Updated:** `2026-12-23T00:21:15+00:00`
+- **Managed Project Repositories:** 2
+- **Ideas in Backlog:** 5
+- **Last Updated:** `2026-12-24T00:18:22+00:00`
